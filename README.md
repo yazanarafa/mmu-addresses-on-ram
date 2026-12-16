@@ -1,6 +1,11 @@
-﻿# mmu-addresses-on-ram
+# mmu-addresses-on-ram
 
-This is an bat file where it get the raw addresses that are currently used by a processes.
-each row is an processes and each one have the start,end,size and number of addresses.
-Also it's good for explaining the mmu where it shows the relocation address for each process.
-mmu is just a hardware device sits between your cpu and the ram or memory and it's job is to order the addresses and convert the logical address to a physical address at the runtime of the process.
+This is a `.bat` script that retrieves raw memory addresses currently used by processes.
+
+Each row represents a process and shows its start address, end address, size, and number of addresses.
+
+## How It Relates to the MMU
+
+This is also useful for explaining the Memory Management Unit (MMU) by showing the relocation address for each process.
+
+The MMU is a hardware component between the CPU and RAM that translates logical addresses into physical addresses at runtime.
